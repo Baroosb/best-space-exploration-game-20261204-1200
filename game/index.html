@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellar Drift — Kepler Run</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand"><span class="brand-mark">◆</span> STELLAR DRIFT <span class="brand-sub">KEPLER RUN</span></div>
+    <div class="resources">
+      <span class="res" id="res-fuel">⛽ Fuel 100</span>
+      <span class="res" id="res-hull">🛡 Hull 100</span>
+      <span class="res" id="res-credits">◉ Credits 40</span>
+      <span class="res" id="res-data">⬢ Data 0</span>
+      <span class="res" id="res-artifacts">✦ Artifacts 0 / 3</span>
+      <span class="res score" id="res-score">Score 0</span>
+    </div>
+  </header>
+  <div id="stage">
+    <canvas id="game" width="960" height="600"></canvas>
+    <aside id="side">
+      <h2>Survey Log</h2>
+      <div id="objective">Objective: Survey 8 worlds · Recover 3 artifacts · Ride the stellar currents · Complete the Kepler Chart</div>
+      <ol id="log"></ol>
+      <div id="planet-card">
+        <h3 id="planet-name">No world selected</h3>
+        <p id="planet-info">Fly close to a planet and press E to scan. Click a planet on the chart to set a course marker.</p>
+      </div>
+      <canvas id="minimap" width="220" height="165"></canvas>
+      <div class="help">
+        <b>Controls</b><br>
+        W A S D / Arrows — thrust &amp; steer<br>
+        Shift — boost (burns fuel faster)<br>
+        E — scan / harvest world<br>
+        F — refuel at Auriga Station (30 credits)<br>
+        Mouse click — set course marker<br>
+        R — restart run
+      </div>
+    </aside>
+    <div id="overlay">
+      <div class="panel">
+        <h1 id="overlay-title">STELLAR DRIFT</h1>
+        <p id="overlay-text">Chart the Kepler Expanse. Survey strange worlds, harvest fuel and data, recover three lost artifacts — and ride the luminous stellar currents that carry a wise captain for free. Do not drift empty into the dark.</p>
+        <button id="start-btn">▶ Launch Expedition</button>
+        <p class="tiny">A complete space exploration game · keyboard + mouse · sound on first keypress</p>
+      </div>
+    </div>
+  </div>
+  <footer id="statusbar"><span id="status">Awaiting launch…</span><span id="clock">Expedition Day 1</span></footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
