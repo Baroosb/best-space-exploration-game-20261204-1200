@@ -1,0 +1,24 @@
+// Stellar Drift — tuning constants for the Kepler Run expedition.
+export const WORLD_WIDTH = 2600;
+export const WORLD_HEIGHT = 1900;
+export const VIEW_WIDTH = 960;
+export const VIEW_HEIGHT = 600;
+export const SHIP_RADIUS = 14;
+export const START_FUEL = 100;
+export const START_HULL = 100;
+export const START_CREDITS = 40;
+export const THRUST = 0.16;
+export const BOOST_MULTIPLIER = 1.9;
+export const DRAG = 0.985;
+export const FUEL_PER_THRUST = 0.045;
+export const FUEL_PER_BOOST = 0.11;
+export const SCAN_RANGE = 120;
+export const SCAN_SECONDS = 1.6;
+export const REFUEL_COST = 30;
+export const REFUEL_AMOUNT = 70;
+export const SURVEY_TARGET = 8;
+export const ARTIFACT_TARGET = 3;
+export const DAY_SECONDS = 45;
+export const ASTEROID_DAMAGE = 7;
+export const CURRENT_FORCE = 0.055;
+export const CURRENT_WIDTH = 95;
